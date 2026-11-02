@@ -1,0 +1,12 @@
+﻿version: '3.8'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    container_name: Gen_OutboxDesign_OrderService
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=A12b13c14.
+    ports:
+      - "1480:1433"
+    restart: always
